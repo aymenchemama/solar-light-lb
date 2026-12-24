@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كشاف شمسي بحسّاس حركة | $27 مع التوصيل بلبنان</title>
+<meta name="description" content="كشاف شمسي بثلاثة رؤوس وحسّاس حركة. $27 والتوصيل مجاني لكل لبنان، والدفع عند الاستلام.">
+<meta property="og:title" content="كشاف شمسي بحسّاس حركة بـ $27">
+<meta property="og:description" content="التوصيل مجاني لكل لبنان والدفع عند الاستلام.">
+<meta property="og:image" content="https://aymenchemama.github.io/solar-light-lb/images/product.webp">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314213D'/><circle cx='16' cy='16' r='7' fill='%23FFC93C'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="hero" id="hero">
+    <div class="lamp" id="lamp">
+      <img src="images/product.webp" width="1200" height="1200" alt="كشاف شمسي أسود بثلاثة رؤوس إضاءة ولوح شمسي وحسّاس حركة" fetchpriority="high">
+      <div class="dark" aria-hidden="true"></div>
+      <button type="button" class="try" id="try" aria-pressed="false">جرّب الحسّاس</button>
+    </div>
+    <div class="pitch">
+      <h1>بتمرّ قدّامه، بيضوّي المدخل</h1>
+      <p class="lead">كشاف شمسي بثلاثة رؤوس. بيشحن من الشمس بالنهار وبيضوّي بالليل، حتى لو الكهربا مقطوعة.</p>
+      <p class="price"><strong dir="ltr">$27</strong> <span>التوصيل مجاني لكل لبنان</span></p>
+      <a class="btn" href="#order">اطلب الكشاف</a>
+      <p class="note">بتدفع كاش بس يوصل لعندك.</p>
+    </div>
+  </section>
+
+  <section class="parts">
+    <h2>شو في بالكشاف</h2>
+    <article>
+      <img src="images/panel.webp" width="630" height="280" loading="lazy" alt="اللوح الشمسي فوق الكشاف">
+      <div><h3>لوح شمسي مركّب فوقه</h3><p>ما بدّه كهربا ولا تمديد شريط، وما بيزيد شي على فاتورة الاشتراك. ركّبه بمحل بتوصله الشمس.</p></div>
+    </article>
+    <article>
+      <img src="images/sensor.webp" width="630" height="280" loading="lazy" alt="حسّاس الحركة تحت الرأس الوسطاني">
+      <div><h3>حسّاس حركة</h3><p>بيلقط الحركة قدّامه وبيضوّي لحاله، فما بتفتّش على المفتاح بالعتمة.</p></div>
+    </article>
+  </section>
+
+  <section class="places">
+    <figure>
+      <img src="images/night.webp" width="990" height="630" loading="lazy" alt="كشاف مضوّي فوق مدخل بيت بالليل">
+      <figcaption>صورة توضيحية للاستعمال</figcaption>
+    </figure>
+    <div>
+      <h2>وين بتركّبه</h2>
+      <ul>
+        <li>فوق مدخل البيت أو البناية</li>
+        <li>بالكاراج وموقف السيارة</li>
+        <li>عالسطح أو البلكون</li>
+        <li>بالجنينة أو حدّ المستودع</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="order-in">
+      <h2>اطلب الكشاف</h2>
+      <p class="sub">عبّي معلوماتك، ومنتصل فيك لنأكّد الطلب قبل ما نبعته.</p>
+      <form id="form" novalidate>
+        <div class="f"><label for="name">الاسم الكامل</label><input id="name" name="name" autocomplete="name" maxlength="80" required><p class="err" id="name-e"></p></div>
+        <div class="f"><label for="phone">رقم التلفون</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="70 123 456" maxlength="22" required><p class="err" id="phone-e"></p></div>
+        <div class="f"><label for="region">المحافظة</label>
+          <select id="region" name="region" required>
+            <option value="">اختار المحافظة</option>
+            <option>بيروت</option><option>جبل لبنان</option><option>كسروان - جبيل</option><option>الشمال</option><option>عكار</option><option>البقاع</option><option>بعلبك - الهرمل</option><option>الجنوب</option><option>النبطية</option>
+          </select><p class="err" id="region-e"></p></div>
+        <div class="f"><label for="address">العنوان</label><input id="address" name="address" autocomplete="street-address" placeholder="البلدة، الشارع، البناية" maxlength="200" required><p class="err" id="address-e"></p></div>
+        <div class="qty"><span id="ql">العدد</span>
+          <div role="group" aria-labelledby="ql"><button type="button" id="minus" aria-label="نقّص واحد">−</button><output id="qty" aria-live="polite">1</output><button type="button" id="plus" aria-label="زيد واحد">+</button></div>
+        </div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="total"><span>المجموع مع التوصيل</span><strong id="total" dir="ltr">$27</strong></p>
+        <button class="btn" id="send">أكّد الطلب</button>
+        <p class="status" id="status" role="alert"></p>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden><h3>وصلنا طلبك</h3><p>منتصل فيك على الرقم اللي كتبته لنأكّد العنوان والتوصيل. خلّي تلفونك قريب.</p></div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>قبل ما تطلب</h2>
+    <details><summary>كيف بدفع؟</summary><p>كاش عند الاستلام. ما في دفع أونلاين وما منطلب رقم بطاقة.</p></details>
+    <details><summary>في شي زيادة على الـ <bdi dir="ltr">$27</bdi>؟</summary><p>لا. سعر القطعة <bdi dir="ltr">$27</bdi> والتوصيل مجاني لكل المحافظات.</p></details>
+    <details><summary>وإذا كان الطقس مغيّم؟</summary><p>بيضل يشحن، بس أقل من يوم مشمس، فبتقصر مدة الإضاءة. اختار محل بتوصله الشمس أكتر وقت ممكن.</p></details>
+  </section>
+</main>
+<div class="bar" id="bar"><strong dir="ltr">$27</strong><a class="btn" href="#order">اطلب الكشاف</a></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
